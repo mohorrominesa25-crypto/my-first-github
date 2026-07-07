@@ -1,6 +1,7 @@
 
 git init
 git add .
+#every time u commit
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/mohorrominesa25-crypto/my-first-github.git
